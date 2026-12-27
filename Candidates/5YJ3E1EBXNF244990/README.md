@@ -41,3 +41,6 @@
 - **Ввоз в Грузию:** действительный salvage допускается; non-repairable, dismantled и parts-only к учёту не допускаются ([WCShipping, 27.03.2026](https://www.wcshipping.com/blog/salvage-vs.-rebuilt-title-how-georgian-customs-treats-each); перевозчик, не официальный источник Грузии).
 - **Copart Condition Report:** $35, видео, доп. фото и 50+ пунктов, срок до 24 рабочих часов, заказ не позже чем за 4 часа до торгов ([Copart](https://www.copart.com/content/us/en/landing-page/copart-vehicle-condition-reports)). Осмотр днища не заявлен.
 - **Решение без новых фото: ставка до $6 500.**
+
+## Под ключ в Тбилиси при ставке $6 500 (2026-12-27)
+До ремонта $9 750–11 000, с ремонтом **$11 250–15 000**, с запасом до ~$15 700. Разбивка и источники: [Import-Georgia/Costs_US_to_Tbilisi.md](../../Import-Georgia/Costs_US_to_Tbilisi.md).

@@ -34,3 +34,10 @@
 Рынок: 2022 front 35–65 тыс. миль, медиана $10 700 (n=8, 5 600–14 800; выборка 10–22.11.2026), то есть могут перебить.
 
 **Статус: интересный**, если до торгов подтверждены днище, батарея и документ.
+
+## Документ и отчёт (проверено 2026-12-27)
+- **Salvage-сертификат Айдахо** — законный документ о собственности, заменяет прежний титул ([ITD](https://itd.idaho.gov/dmv/registrations-plates-titles/salvage-vehicles/)). Это не документ «только на запчасти».
+- **Вывоз из США:** правила таможни признают действующий Salvage Title, нужен оригинал ([19 CFR 192.2](https://www.law.cornell.edu/cfr/text/19/192.2), по выдержке из поиска).
+- **Ввоз в Грузию:** действительный salvage допускается; non-repairable, dismantled и parts-only к учёту не допускаются ([WCShipping, 27.03.2026](https://www.wcshipping.com/blog/salvage-vs.-rebuilt-title-how-georgian-customs-treats-each); перевозчик, не официальный источник Грузии).
+- **Copart Condition Report:** $35, видео, доп. фото и 50+ пунктов, срок до 24 рабочих часов, заказ не позже чем за 4 часа до торгов ([Copart](https://www.copart.com/content/us/en/landing-page/copart-vehicle-condition-reports)). Осмотр днища не заявлен.
+- **Решение без новых фото: ставка до $6 500.**
